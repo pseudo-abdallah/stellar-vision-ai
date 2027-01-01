@@ -1,4 +1,4 @@
-"""AstroLearn experiment checkpoint: two controlled comparisons on validation scenes.
+"""StellarVision AI experiment checkpoint: two controlled comparisons on validation scenes.
 
 Run: python experiments.py --run
 Verify saved checkpoints: python experiments.py --verify

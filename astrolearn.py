@@ -1,4 +1,4 @@
-"""Synthetic-star baseline checkpoint for CpE439 AstroLearn.
+"""Synthetic-star baseline checkpoint for CpE439 StellarVision AI.
 
 Only validation scenes are used for checkpoint/model/threshold choices.
 The 300 test scenes are generated but NEVER evaluated by this code.

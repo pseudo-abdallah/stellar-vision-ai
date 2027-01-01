@@ -1,4 +1,4 @@
-# AstroLearn · Star detection in simulated images
+# StellarVision AI – Deep Learning for Astronomical Star Detection
 
 Can a small neural network find faint stars that a Gaussian peak detector misses? On 300 synthetic validation images, a **9,441-parameter PyTorch CNN** reduced missed stars from **74 to 1**. The trade-off was seven additional false detections and slightly less precise centre estimates.
 
@@ -11,8 +11,8 @@ Teal circles mark known centres. Orange crosses mark detections. This example hi
 Use Python 3.12 in a virtual environment. A CPU is sufficient. The first run recreates 2,000 images from fixed seeds. The trained weights are included.
 
 ```bash
-git clone https://github.com/pseudo-abdallah/astrolearn-star-detection.git
-cd astrolearn-star-detection
+git clone https://github.com/pseudo-abdallah/stellar-vision-ai.git
+cd stellar-vision-ai
 python -m pip install -r requirements.txt
 python demo.py --scene 1537
 python demo.py --scene 1664
