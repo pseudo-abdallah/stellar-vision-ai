@@ -1,0 +1,47 @@
+{
+  "project": "AstroLearn: simulated star-centre detection",
+  "scene_seed": 439,
+  "images": 2000,
+  "resolution": [
+    128,
+    128
+  ],
+  "split": {
+    "train": 1400,
+    "validation": 300,
+    "test": 300
+  },
+  "stars_per_scene": [
+    10,
+    40
+  ],
+  "star_sigma_px": [
+    1.0,
+    2.0
+  ],
+  "star_peak_intensity": [
+    0.2,
+    0.8
+  ],
+  "minimum_centre_spacing_px": 6,
+  "background_range": [
+    0.02,
+    0.1
+  ],
+  "gaussian_noise_sd": [
+    0.01,
+    0.05
+  ],
+  "matching_tolerance_px": 3,
+  "cnn_channels": [
+    16,
+    32,
+    16
+  ],
+  "cnn_epochs": 6,
+  "cnn_batch_size": 16,
+  "learning_rate": 0.001,
+  "positive_loss_weight": 20,
+  "augmentation": false,
+  "test_evaluation": false
+}

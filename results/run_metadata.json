@@ -1,0 +1,10 @@
+{
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "processor": "",
+  "cpu_threads": 4,
+  "run_type": "validation-only small CNN, 1400 training scenes with random 32px crops",
+  "dataset": "generated from fixed seeds"
+}

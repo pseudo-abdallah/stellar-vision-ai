@@ -1,0 +1,28 @@
+{
+  "setting": "augmentation_on",
+  "seed": 440,
+  "augmented": true,
+  "train_n": 1400,
+  "epochs": 6,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "positive_loss_weight": 20,
+  "training_crop_px": 32,
+  "eval_size_px": 128,
+  "validation_n": 300,
+  "test_n": 300,
+  "test_evaluated": false,
+  "best_epoch": 2,
+  "best_threshold": 0.8,
+  "train_seconds": 15.539108671000008,
+  "validation": {
+    "precision": 0.9992018092324065,
+    "recall": 0.9970795167927784,
+    "f1": 0.998139534883721,
+    "tp": 7511,
+    "fp": 6,
+    "fn": 22,
+    "mean_centre_error_px": 0.41400233553157445,
+    "n_images": 300
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "category": "Baseline missed stars",
+    "scene_id": "scene_1537",
+    "baseline_f1": 0.9433962264150944,
+    "cnn_f1": 1.0,
+    "baseline_fn": 3,
+    "cnn_fp": 0,
+    "cnn_fn": 0
+  },
+  {
+    "category": "CNN false positives",
+    "scene_id": "scene_1664",
+    "baseline_f1": 1.0,
+    "cnn_f1": 0.8666666666666667,
+    "baseline_fn": 0,
+    "cnn_fp": 4,
+    "cnn_fn": 0
+  },
+  {
+    "category": "CNN missed stars",
+    "scene_id": "scene_1456",
+    "baseline_f1": 1.0,
+    "cnn_f1": 0.9866666666666667,
+    "baseline_fn": 0,
+    "cnn_fp": 0,
+    "cnn_fn": 1
+  },
+  {
+    "category": "Largest CNN F1 gain",
+    "scene_id": "scene_1636",
+    "baseline_f1": 0.9454545454545454,
+    "cnn_f1": 1.0,
+    "baseline_fn": 3,
+    "cnn_fp": 0,
+    "cnn_fn": 0
+  }
+]

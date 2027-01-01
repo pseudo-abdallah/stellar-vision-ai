@@ -1,0 +1,38 @@
+{
+  "baseline_validation": {
+    "precision": 0.9998659517426274,
+    "recall": 0.9901765564848002,
+    "f1": 0.9949976655772694,
+    "tp": 7459,
+    "fp": 1,
+    "fn": 74,
+    "mean_centre_error_px": 0.3894556283031181,
+    "n_images": 300
+  },
+  "cnn_validation": {
+    "precision": 0.9989389920424403,
+    "recall": 0.9998672507633081,
+    "f1": 0.9994029058581569,
+    "tp": 7532,
+    "fp": 8,
+    "fn": 1,
+    "mean_centre_error_px": 0.4207611655286178,
+    "n_images": 300
+  },
+  "validation_f1_difference": 0.004405240280887512,
+  "baseline_threshold": 6.0,
+  "cnn_threshold": 0.8,
+  "best_epoch": 5,
+  "train_seconds": 27.514295015000016,
+  "baseline_search_seconds": null,
+  "inference_median_ms": 2.8555389999382896,
+  "inference_p95_ms": 3.73526480008195,
+  "model_parameters": 9441,
+  "train_images": 1400,
+  "validation_images": 300,
+  "test_images": 300,
+  "test_evaluated": false,
+  "independent_training_seeds": 1,
+  "seed": 439,
+  "training_crop_size": 32
+}
